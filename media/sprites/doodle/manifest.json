@@ -1,0 +1,39 @@
+{
+  "id": "doodle",
+  "name": "Doodle",
+  "personality": "A charming, slightly messy hand-drawn doodle companion in the style of Notion illustrations. Expressive eyes, loose lines, and warm personality.",
+  "frameWidth": 128,
+  "frameHeight": 128,
+  "states": {
+    "idle": {
+      "file": "idle.png",
+      "frames": 4,
+      "duration": 800,
+      "loop": true
+    },
+    "thinking": {
+      "file": "thinking.png",
+      "frames": 3,
+      "duration": 600,
+      "loop": true
+    },
+    "coding": {
+      "file": "coding.png",
+      "frames": 4,
+      "duration": 500,
+      "loop": true
+    },
+    "success": {
+      "file": "success.png",
+      "frames": 3,
+      "duration": 400,
+      "loop": false
+    },
+    "error": {
+      "file": "error.png",
+      "frames": 2,
+      "duration": 500,
+      "loop": false
+    }
+  }
+}
